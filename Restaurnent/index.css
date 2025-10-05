@@ -1,0 +1,123 @@
+:root{
+    --yellow:#FFC54D;
+}
+body h2{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.landing{
+    background-image:url(spicy.jpg) ;
+    background-size:cover ;
+    background-position: center;
+    height: 100vh;
+    color: whitesmoke;
+}
+header a{
+    text-decoration: none;
+    color: rgb(164, 164, 22);
+}
+header{
+    display: flex;
+    padding: 1em;
+}
+#logo{
+    flex: 3;
+    font-weight: bold;
+}
+nav{
+    flex: 2;
+    display: flex;
+}
+nav a{
+    flex: 1;
+}
+nav a:hover{
+    color: greenyellow;
+}
+.maintext{
+    display: flex;
+    flex-direction: column;
+    height: 50vh;
+    justify-content: center;
+    padding: 2em;
+}
+.tagline1{
+    color: rgb(131, 133, 13);
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.tagline2{
+    color: greenyellow;
+}
+.maintext{
+    margin-top: .75em;
+    padding: 2em;
+    margin-bottom: 5px;
+}
+.maintext button{
+    width: 20vw;
+    margin: 2em;
+    border-radius: 10px;
+    padding: .7em;
+    background-color: rgb(10, 104, 28);
+    border: 1px solid rgb(101, 129, 59);
+    color:white;
+}
+.menu{
+    display: flex;
+    background-color: rgba(68, 99, 7, 0.208);
+    background-color: linear-gradient(to right, rgb(164, 6, 6), rgb(69, 109, 10));
+    grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+    justify-content: center;
+}
+#menuheading,#locheading{
+    background-color: linear-gradient(to right,rgb(97, 9, 9),rgb(74, 118, 9));
+    font-size: 2.5em;
+    color: rgba(74, 115, 7, 0.363);
+    background-color: rgba(68, 99, 7, 0.208);
+    display: flex;
+    justify-content: center;
+}
+.menu th {
+    color: green;
+    font-size: 2em; 
+}
+table{
+    width: 100%;
+    padding: 2em;
+}
+.menu tr{
+    display: flex;
+    justify-content: center;
+    margin-top: .8em;
+}
+.menu td:nth-child(1){
+    flex: 1;
+    justify-self: left;
+}
+.menu td:nth-child(2){
+    justify-self: right;
+}
+.maincourse{
+grid-row:span 2;
+}
+.locations{
+    color: rgba(30, 6, 6, 0.719);
+    background-color: rgba(68, 99, 7, 0.208) !important;
+    display: flex;
+}
+.locations div{
+    flex: 1;
+    padding: 1em;
+    /* min-width: 220px; */
+}
+.locations h2{
+    margin-bottom: .8em;
+}
+footer{
+    background-color: rgba(36, 5, 67, 0.21);
+    color: rgb(23, 1, 1);
+    padding: .25em 1em;
+}
+
